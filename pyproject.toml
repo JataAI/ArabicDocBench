@@ -1,0 +1,112 @@
+[project]
+name = "arabicdocbench"
+dynamic = ["version"]
+description = "ArabicDocBench: scorers for document parsers on Arabic pages"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+authors = [
+    { name = "JATA AI" },
+]
+keywords = ["arabic", "document-parsing", "ocr", "benchmark", "evaluation", "markdown", "tables"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "fire>=0.7.1",
+    "markdown-it-py>=3.0",
+    "numpy>=1.24.0",
+    "pydantic>=2.0.0",
+    "rapidfuzz>=3.0.0",
+    "regex>=2024.0.0",
+    "scipy>=1.16.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.14.5",
+    "mypy>=1.18.2",
+]
+
+[project.urls]
+Repository = "https://github.com/JataAI/ArabicDocBench"
+Issues = "https://github.com/JataAI/ArabicDocBench/issues"
+Changelog = "https://github.com/JataAI/ArabicDocBench/blob/main/CHANGELOG.md"
+
+[project.scripts]
+bench = "arabicdocbench.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/arabicdocbench/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/arabicdocbench"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+    "src/arabicdocbench",
+    "tests",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "NOTICE",
+]
+exclude = [
+    "**/__pycache__",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+    "C4", # flake8-comprehensions
+    "UP", # pyupgrade
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["arabicdocbench"]
+
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = [
+    "fire",
+    "scipy.*",
+]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = "arabicdocbench.test_cases.parse_rule_schemas"
+ignore_errors = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = ["-v", "--strict-markers", "--tb=short"]
