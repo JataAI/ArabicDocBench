@@ -23,6 +23,8 @@ and added the Arabic policies described [below](#arabic-evaluation-policies). Se
 ## Leaderboard
 
 <!-- LEADERBOARD:START -->
+### Public set
+
 Scores on the 105 public pages.
 
 | Rank | Parser | Kind | Overall | Text | Formatting | Tables |
@@ -37,14 +39,42 @@ Scores on the 105 public pages.
 | 8 | Muse Spark 1.3 (minimal reasoning) | Vision model | 72.9 | 52.3 | 91.9 | 74.6 |
 | 9 | Mistral OCR 4.1 | OCR model | 72.3 | 49.1 | 88.8 | 78.9 |
 | 10 | GPT-6 Luna | Vision model | 70.2 | 38.4 | 92.5 | 79.8 |
-| 11 | GPT 5.6 Terra | Vision model | 67.1 | 36.9 | 89.9 | 74.5 |
-| 12 | LightOnOCR-3 1B | OCR model | 66.3 | 37.9 | 90.2 | 70.8 |
-| 13 | dots.mocr | OCR model | 66.0 | 45.2 | 87.1 | 65.6 |
-| 14 | PaddleOCR-VL 1.6 | OCR model | 42.9 | 21.6 | 77.4 | 29.8 |
-| 15 | Nemotron 3.5 Parse | OCR model | 42.5 | 20.3 | 84.1 | 23.1 |
-| 16 | Infinity-Parser2 Flash | OCR model | 42.3 | 13.6 | 84.3 | 28.9 |
-| 17 | MinerU 2.5 Pro | OCR model | 37.5 | 7.2 | 76.9 | 28.5 |
-| 18 | TeleOCR | OCR model | 11.0 | 0.7 | 23.3 | 9.1 |
+| 11 | Qwen4 35B A3B | Vision model | 69.5 | 41.6 | 91.9 | 75.1 |
+| 12 | GPT 5.6 Terra | Vision model | 67.1 | 36.9 | 89.9 | 74.5 |
+| 13 | LightOnOCR-3 1B | OCR model | 66.3 | 37.9 | 90.2 | 70.8 |
+| 14 | dots.mocr | OCR model | 66.0 | 45.2 | 87.1 | 65.6 |
+| 15 | chandra-ocr-2 | OCR model | 61.8 | 36.1 | 83.5 | 65.7 |
+| 16 | dots.ocr | OCR model | 61.3 | 41.9 | 87.0 | 55.1 |
+| 17 | MonkeyOCRv2-B | OCR model | 56.7 | 37.6 | 77.0 | 55.5 |
+| 18 | MonkeyOCRv2-S | OCR model | 56.3 | 36.3 | 76.2 | 56.5 |
+| 19 | HunyuanOCR 1.5 | OCR model | 50.4 | 33.2 | 80.6 | 37.3 |
+| 20 | PaddleOCR-VL 1.6 | OCR model | 42.9 | 21.6 | 77.4 | 29.8 |
+| 21 | Nemotron 3.5 Parse | OCR model | 42.5 | 20.3 | 84.1 | 23.1 |
+| 22 | Infinity-Parser2 Flash | OCR model | 42.3 | 13.6 | 84.3 | 28.9 |
+| 23 | PaddleOCR-VL 1.5 | OCR model | 41.7 | 19.3 | 78.1 | 27.6 |
+| 24 | MinerU 2.5 Pro | OCR model | 37.5 | 7.2 | 76.9 | 28.5 |
+| 25 | TeleOCR | OCR model | 11.0 | 0.7 | 23.3 | 9.1 |
+
+### Private set
+
+Scores on the 104 private pages, for the models run on them so far.
+
+| Rank | Parser | Kind | Overall | Text | Formatting | Tables |
+| ---: | --- | --- | ---: | ---: | ---: | ---: |
+| 1 | Qwen4 35B A3B | Vision model | 73.7 | 57.1 | 90.8 | 73.3 |
+| 2 | dots.mocr | OCR model | 68.0 | 58.5 | 89.5 | 56.1 |
+| 3 | chandra-ocr-2 | OCR model | 66.2 | 47.3 | 81.6 | 69.8 |
+| 4 | dots.ocr | OCR model | 62.2 | 50.2 | 90.0 | 46.2 |
+| 5 | LightOnOCR-3 1B | OCR model | 59.2 | 53.6 | 91.5 | 32.7 |
+| 6 | MonkeyOCRv2-B | OCR model | 55.0 | 46.8 | 82.2 | 36.0 |
+| 7 | HunyuanOCR 1.5 | OCR model | 54.5 | 45.4 | 87.4 | 30.8 |
+| 8 | MonkeyOCRv2-S | OCR model | 49.4 | 42.9 | 73.0 | 32.1 |
+| 9 | Nemotron 3.5 Parse | OCR model | 47.5 | 24.0 | 79.2 | 39.3 |
+| 10 | PaddleOCR-VL 1.5 | OCR model | 45.4 | 31.8 | 74.7 | 29.7 |
+| 11 | PaddleOCR-VL 1.6 | OCR model | 44.7 | 29.4 | 74.8 | 29.8 |
+| 12 | Infinity-Parser2 Flash | OCR model | 40.6 | 25.0 | 67.5 | 29.4 |
+| 13 | MinerU 2.5 Pro | OCR model | 39.2 | 13.4 | 79.5 | 24.8 |
+| 14 | TeleOCR | OCR model | 13.7 | 0.0 | 24.0 | 16.9 |
 <!-- LEADERBOARD:END -->
 
 How to read the leaderboard:
