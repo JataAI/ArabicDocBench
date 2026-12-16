@@ -48,12 +48,13 @@ Scores on the 105 public pages.
 | 17 | MonkeyOCRv2-B | OCR model | 56.7 | 37.6 | 77.0 | 55.5 |
 | 18 | MonkeyOCRv2-S | OCR model | 56.3 | 36.3 | 76.2 | 56.5 |
 | 19 | HunyuanOCR 1.5 | OCR model | 50.4 | 33.2 | 80.6 | 37.3 |
-| 20 | PaddleOCR-VL 1.6 | OCR model | 42.9 | 21.6 | 77.4 | 29.8 |
-| 21 | Nemotron 3.5 Parse | OCR model | 42.5 | 20.3 | 84.1 | 23.1 |
-| 22 | Infinity-Parser2 Flash | OCR model | 42.3 | 13.6 | 84.3 | 28.9 |
-| 23 | PaddleOCR-VL 1.5 | OCR model | 41.7 | 19.3 | 78.1 | 27.6 |
-| 24 | MinerU 2.5 Pro | OCR model | 37.5 | 7.2 | 76.9 | 28.5 |
-| 25 | TeleOCR | OCR model | 11.0 | 0.7 | 23.3 | 9.1 |
+| 20 | Waraqa v1 | OCR model | 48.3 | 33.8 | 75.5 | 35.6 |
+| 21 | PaddleOCR-VL 1.6 | OCR model | 42.9 | 21.6 | 77.4 | 29.8 |
+| 22 | Nemotron 3.5 Parse | OCR model | 42.5 | 20.3 | 84.1 | 23.1 |
+| 23 | Infinity-Parser2 Flash | OCR model | 42.3 | 13.6 | 84.3 | 28.9 |
+| 24 | PaddleOCR-VL 1.5 | OCR model | 41.7 | 19.3 | 78.1 | 27.6 |
+| 25 | MinerU 2.5 Pro | OCR model | 37.5 | 7.2 | 76.9 | 28.5 |
+| 26 | TeleOCR | OCR model | 11.0 | 0.7 | 23.3 | 9.1 |
 
 ### Private set
 
@@ -69,12 +70,13 @@ Scores on the 104 private pages, for the models run on them so far.
 | 6 | MonkeyOCRv2-B | OCR model | 55.0 | 46.8 | 82.2 | 36.0 |
 | 7 | HunyuanOCR 1.5 | OCR model | 54.5 | 45.4 | 87.4 | 30.8 |
 | 8 | MonkeyOCRv2-S | OCR model | 49.4 | 42.9 | 73.0 | 32.1 |
-| 9 | Nemotron 3.5 Parse | OCR model | 47.5 | 24.0 | 79.2 | 39.3 |
-| 10 | PaddleOCR-VL 1.5 | OCR model | 45.4 | 31.8 | 74.7 | 29.7 |
-| 11 | PaddleOCR-VL 1.6 | OCR model | 44.7 | 29.4 | 74.8 | 29.8 |
-| 12 | Infinity-Parser2 Flash | OCR model | 40.6 | 25.0 | 67.5 | 29.4 |
-| 13 | MinerU 2.5 Pro | OCR model | 39.2 | 13.4 | 79.5 | 24.8 |
-| 14 | TeleOCR | OCR model | 13.7 | 0.0 | 24.0 | 16.9 |
+| 9 | Waraqa v1 | OCR model | 49.0 | 39.0 | 75.5 | 32.6 |
+| 10 | Nemotron 3.5 Parse | OCR model | 47.5 | 24.0 | 79.2 | 39.3 |
+| 11 | PaddleOCR-VL 1.5 | OCR model | 45.4 | 31.8 | 74.7 | 29.7 |
+| 12 | PaddleOCR-VL 1.6 | OCR model | 44.7 | 29.4 | 74.8 | 29.8 |
+| 13 | Infinity-Parser2 Flash | OCR model | 40.6 | 25.0 | 67.5 | 29.4 |
+| 14 | MinerU 2.5 Pro | OCR model | 39.2 | 13.4 | 79.5 | 24.8 |
+| 15 | TeleOCR | OCR model | 13.7 | 0.0 | 24.0 | 16.9 |
 <!-- LEADERBOARD:END -->
 
 How to read the leaderboard:
