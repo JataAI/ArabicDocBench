@@ -1,0 +1,80 @@
+{
+  "name": "blood-ocr-md",
+  "dataset": "ArabicDocBench-public",
+  "pages_set": "real",
+  "limit_per_subset": null,
+  "scored_at": "2027-01-01T17:09:12",
+  "scorer_commit": "a695521",
+  "overall": {
+    "pages": 105,
+    "failed_or_missing": 15,
+    "text": 0.0949,
+    "formatting": 0.7877,
+    "tables": 0.4524,
+    "text_pages": 83,
+    "formatting_pages": 49,
+    "tables_pages": 22,
+    "mean_seconds": 0.0,
+    "text_classes": 3,
+    "formatting_classes": 2,
+    "tables_classes": 2,
+    "overall_score": 0.445
+  },
+  "subsets": {
+    "ar_real_dense_text": {
+      "pages": 46,
+      "failed_or_missing": 0,
+      "text": 0.1439,
+      "formatting": 0.7844,
+      "tables": null,
+      "text_pages": 46,
+      "formatting_pages": 33,
+      "tables_pages": 0,
+      "mean_seconds": 0.0
+    },
+    "ar_real_figures": {
+      "pages": 24,
+      "failed_or_missing": 3,
+      "text": 0.1408,
+      "formatting": 0.7911,
+      "tables": null,
+      "text_pages": 24,
+      "formatting_pages": 16,
+      "tables_pages": 0,
+      "mean_seconds": 0.0
+    },
+    "ar_real_full_tables": {
+      "pages": 11,
+      "failed_or_missing": 0,
+      "text": null,
+      "formatting": null,
+      "tables": 0.4259,
+      "text_pages": 0,
+      "formatting_pages": 0,
+      "tables_pages": 11,
+      "mean_seconds": 0.0
+    },
+    "ar_real_handwriting": {
+      "pages": 13,
+      "failed_or_missing": 12,
+      "text": 0.0,
+      "formatting": null,
+      "tables": null,
+      "text_pages": 13,
+      "formatting_pages": 0,
+      "tables_pages": 0,
+      "mean_seconds": 0.0
+    },
+    "ar_real_tables_text": {
+      "pages": 11,
+      "failed_or_missing": 0,
+      "text": null,
+      "formatting": null,
+      "tables": 0.4789,
+      "text_pages": 0,
+      "formatting_pages": 0,
+      "tables_pages": 11,
+      "mean_seconds": 0.0
+    }
+  }
+}
